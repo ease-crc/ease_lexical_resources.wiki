@@ -27,8 +27,8 @@ Sometimes you want a quick, human readable overview of an entity, sometimes you 
 
 ### getConceptNetName
 
-Input: a DFL entity name
-Output: name of the corresponding entity in ConceptNet, if it exists
+Input: a DFL entity name\
+Output: name of the corresponding entity in ConceptNet, if it exists\
 Example:
 ```python
 wnl.getConceptNetName('aircraft.n.wn.artifact')
@@ -37,8 +37,8 @@ wnl.getConceptNetName('aircraft.n.wn.artifact')
 
 ### getDFLNamesForConceptNetName
 
-Input: a ConceptNet entity name
-Output: a set of names of the corresponding entities in DFL, if any exist
+Input: a ConceptNet entity name\
+Output: a set of names of the corresponding entities in DFL, if any exist\
 Example:
 ```python
 wnl.getDFLNamesForConceptNetName('/c/en/aircraft/n/wn/artifact')
@@ -47,8 +47,8 @@ wnl.getDFLNamesForConceptNetName('/c/en/aircraft/n/wn/artifact')
 
 ### getDFLNamesForWordNetID
 
-Input: a WordNet synset id
-Output: a set of names of the corresponding entities in DFL, if any exist
+Input: a WordNet synset id\
+Output: a set of names of the corresponding entities in DFL, if any exist\
 Example:
 ```python
 wnl.getDFLNamesForWordNetID('02689427-n')
@@ -57,8 +57,8 @@ wnl.getDFLNamesForWordNetID('02689427-n')
 
 ### getDefinitions
 
-Input: a DFL entity name
-Output: a string describing in human readable form which synsets and definitions correspond to the DFL entity
+Input: a DFL entity name\
+Output: a string describing in human readable form which synsets and definitions correspond to the DFL entity\
 Example:
 ```python
 wnl.getDefinitions("aircraft.n.wn.artifact")
@@ -67,8 +67,8 @@ wnl.getDefinitions("aircraft.n.wn.artifact")
 
 ### getWordNetSynsetsAndDefs
 
-Input: a DFL entity name
-Output: a list of (synset id, definition) pairs
+Input: a DFL entity name\
+Output: a list of (synset id, definition) pairs\
 Example:
 ```python
 wnl.getWordNetSynsetsAndDefs("aircraft.n.wn.artifact")
@@ -77,8 +77,8 @@ wnl.getWordNetSynsetsAndDefs("aircraft.n.wn.artifact")
 
 ### whoIsDFLEntity
 
-Input: a DFL entity name
-Output: a human-readable string listing the links from the DFL entity to ConceptNet entities and WordNet synsets
+Input: a DFL entity name\
+Output: a human-readable string listing the links from the DFL entity to ConceptNet entities and WordNet synsets\
 Example:
 ```python
 wnl.whoIsDFLEntity("aircraft.n.wn.artifact")
