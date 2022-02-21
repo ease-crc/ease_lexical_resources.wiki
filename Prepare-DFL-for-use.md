@@ -1,3 +1,5 @@
+Working with DFL requires python 3.4.3 or later. The following packages must be available: os, sys, ast, re (all likely already present in any python); progressbar, requests, xml.
+
 First, git clone this repository.
 
 Second, download a Konclude executable from [here](https://www.derivo.de/products/konclude/download/) and copy it to the bin folder.
