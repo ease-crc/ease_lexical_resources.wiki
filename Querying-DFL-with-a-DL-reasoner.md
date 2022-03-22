@@ -32,8 +32,11 @@ print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:fl
 
 print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:cut.v.wn.contact.Instrument"))
 print("    ", dl.whatHasDisposition("dfl:cut.v.wn.contact.Instrument"))
-print("    ", dl.whatDispositionsDoesObjectHave("dfl:knife.n.wn.artifact"))
+print("    ", dl.whatDispositionsDoesObjectHave("dfl:knife.n.wn.artifact..tool"))
 print("    ", dl.whatDispositionsDoesObjectHave("dfl:apple.n.wn.food"))
+print("    ", dl.whatToolsCanPerformTaskOnObject('dfl:cut.v.wn.contact', 'dfl:apple.n.wn.food'))
+print("    ", dl.whatObjectsCanToolPerformTaskOn('dfl:cut.v.wn.contact', 'dfl:table_knife.n.wn.artifact'))
+
 ```
 
 The inputs/outputs of the above mentioned functions are described below.
@@ -58,6 +61,11 @@ Output: set of names of dispositions that the object provably has
 Input: name of a disposition concept from dfl; the name must include either the "dfl:" prefix or be specified as a full IRI\
 Output: set of names of objects that provably have the disposition
 
+### whatObjectsCanToolPerformTaskOn
+
+Input: name of a task concept, name of an object concept that is the instrument of the task
+Output: set of names of concepts for objects that can be patients of the given task, when performed with the given instrument
+
 ### whatSubclasses
 
 Input: name of a concept; the name must include a prefix from among "dfl:", "dul:", "owl:", "soma:" or be specified as a full IRI\
@@ -68,3 +76,7 @@ Output: set of names of subconcepts
 Input: name of a concept; the name must include a prefix from among "dfl:", "dul:", "owl:", "soma:" or be specified as a full IRI\
 Output: set of names of superconcepts
 
+### whatToolsCanPerformTaskOnObject
+
+Input: name of a task concept, name of an object concept that is the patient of the task
+Output: set of names of concepts for objects that can act as instruments in the given task, performed on the given patient
