@@ -31,10 +31,15 @@ print("    ", dl.whatHasDisposition("dfl:fly.v.wn.motion.Theme"))
 print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:fly.v.wn.motion.Theme"))
 
 print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:cut.v.wn.contact.Instrument"))
+
 print("    ", dl.whatHasDisposition("dfl:cut.v.wn.contact.Instrument"))
+
 print("    ", dl.whatDispositionsDoesObjectHave("dfl:knife.n.wn.artifact..tool"))
+
 print("    ", dl.whatDispositionsDoesObjectHave("dfl:apple.n.wn.food"))
+
 print("    ", dl.whatToolsCanPerformTaskOnObject('dfl:cut.v.wn.contact', 'dfl:apple.n.wn.food'))
+
 print("    ", dl.whatObjectsCanToolPerformTaskOn('dfl:cut.v.wn.contact', 'dfl:table_knife.n.wn.artifact'))
 
 ```
@@ -63,7 +68,7 @@ Output: set of names of objects that provably have the disposition
 
 ### whatObjectsCanToolPerformTaskOn
 
-Input: name of a task concept, name of an object concept that is the instrument of the task
+Input: name of a task concept, name of an object concept that is the instrument of the task; names must include either the "dfl:", "soma:", "dul:" prefixes or be specified as full IRIs\
 Output: set of names of concepts for objects that can be patients of the given task, when performed with the given instrument
 
 ### whatSubclasses
@@ -78,5 +83,5 @@ Output: set of names of superconcepts
 
 ### whatToolsCanPerformTaskOnObject
 
-Input: name of a task concept, name of an object concept that is the patient of the task
+Input: name of a task concept, name of an object concept that is the patient of the task; names must include either the "dfl:", "soma:", "dul:" prefixes or be specified as full IRIs\
 Output: set of names of concepts for objects that can act as instruments in the given task, performed on the given patient
