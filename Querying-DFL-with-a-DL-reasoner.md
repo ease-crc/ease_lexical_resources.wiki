@@ -38,8 +38,10 @@ print("    ", dl.whatDispositionsDoesObjectHave("dfl:knife.n.wn.artifact..tool")
 
 print("    ", dl.whatDispositionsDoesObjectHave("dfl:apple.n.wn.food"))
 
+# query what tools can be used to perform a particular task on a particular object
 print("    ", dl.whatToolsCanPerformTaskOnObject('dfl:cut.v.wn.contact', 'dfl:apple.n.wn.food'))
 
+# query what objects can a particular task be performed on while using a particular tool
 print("    ", dl.whatObjectsCanToolPerformTaskOn('dfl:cut.v.wn.contact', 'dfl:table_knife.n.wn.artifact'))
 
 ```
