@@ -30,19 +30,19 @@ print("    ", dl.whatHasDisposition("dfl:fly.v.wn.motion..assisted.Instrument"))
 # NOTE: this query is slow because inference for absence of dispositions is not cached yet
 print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:fly.v.wn.motion..assisted.Instrument"))
 
-print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:cut.v.wn.contact.Instrument"))
+print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:cut.v.wn.contact..separate.Instrument"))
 
-print("    ", dl.whatHasDisposition("dfl:cut.v.wn.contact.Instrument"))
+print("    ", dl.whatHasDisposition("dfl:cut.v.wn.contact..separate.Instrument"))
 
 print("    ", dl.whatDispositionsDoesObjectHave("dfl:knife.n.wn.artifact..tool"))
 
 print("    ", dl.whatDispositionsDoesObjectHave("dfl:apple.n.wn.food"))
 
 # query what tools can be used to perform a particular task on a particular object
-print("    ", dl.whatToolsCanPerformTaskOnObject('dfl:cut.v.wn.contact', 'dfl:apple.n.wn.food'))
+print("    ", dl.whatToolsCanPerformTaskOnObject('dfl:cut.v.wn.contact..separate', 'dfl:apple.n.wn.food'))
 
 # query what objects can a particular task be performed on while using a particular tool
-print("    ", dl.whatObjectsCanToolPerformTaskOn('dfl:cut.v.wn.contact', 'dfl:table_knife.n.wn.artifact'))
+print("    ", dl.whatObjectsCanToolPerformTaskOn('dfl:cut.v.wn.contact..separate', 'dfl:table_knife.n.wn.artifact'))
 
 ```
 
