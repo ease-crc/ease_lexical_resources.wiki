@@ -24,11 +24,11 @@ print("    ", dl.whatSubclasses("dfl:aircraft.n.wn.artifact"))
 print("    ", dl.whatDispositionsDoesObjectHave("dfl:aircraft.n.wn.artifact"))
 
 # query for which objects provably have a given disposition; loosely speaking, "what can do a particular task?"
-print("    ", dl.whatHasDisposition("dfl:fly.v.wn.motion.Theme"))
+print("    ", dl.whatHasDisposition("dfl:fly.v.wn.motion..assisted.Instrument"))
 
 # query whether a particular object has a particular disposition
 # NOTE: this query is slow because inference for absence of dispositions is not cached yet
-print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:fly.v.wn.motion.Theme"))
+print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:fly.v.wn.motion..assisted.Instrument"))
 
 print("    ", dl.doesObjectHaveDisposition("dfl:aircraft.n.wn.artifact", "dfl:cut.v.wn.contact.Instrument"))
 
