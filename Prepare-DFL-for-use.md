@@ -1,9 +1,7 @@
-Working with DFL requires python 3.4.3 or later. The following packages must be available: os, sys, ast, re (all likely already present in any python); progressbar, requests, xml.
+Working with DFL requires python 3.4.3 or later. The following packages must be available: os, sys, ast, re (all likely already present in any python); inflection, progressbar, requests, xml.
 
-First, git clone this repository.
+First, git clone this repository and run pip install in the src folder, or use whatever other python package installer you have.
 
-Second, download a Konclude executable from [here](https://www.derivo.de/products/konclude/download/) and copy it to the bin folder.
-
-Third, go to the src folder and run the buildDFL_DL.py script. This should take only a few minutes.
+Second, download a Konclude executable from [here](https://www.derivo.de/products/konclude/download/) and update your PATH variable to also include the folder where the executable is.
 
 At this point, you have a SOMA_DFL.owl file that is ready for reasoning.
