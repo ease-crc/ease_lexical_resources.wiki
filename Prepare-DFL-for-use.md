@@ -4,4 +4,4 @@ First, git clone this repository and run pip install in the src folder, or use w
 
 Second, download a Konclude executable from [here](https://www.derivo.de/products/konclude/download/) and update your PATH variable to also include the folder where the executable is.
 
-At this point, you have a SOMA_DFL.owl file that is ready for reasoning.
+At this point, you are ready for reasoning with SOMA\_DFL.
